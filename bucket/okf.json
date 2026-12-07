@@ -1,12 +1,12 @@
 {
-  "version": "0.4.4",
+  "version": "0.4.5",
   "description": "Offline command-line workbench for Open Knowledge Format bundles",
   "homepage": "https://github.com/koizumikento/okf-workbench",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/koizumikento/okf-workbench/releases/download/v0.4.4/okf-cli-windows-x86_64.tar.gz",
-      "hash": "f5df0ebaaf9babac6935131e9cb5b6536f33b6f95e2216759b211c90ed5a3bb8",
+      "url": "https://github.com/koizumikento/okf-workbench/releases/download/v0.4.5/okf-cli-windows-x86_64.tar.gz",
+      "hash": "8e62ae4b3541aed70ebba1b0c7142f8f2ad6383ad59d4fab2a8d0bd405d22cc5",
       "extract_dir": "okf-cli-windows-x86_64"
     }
   },
