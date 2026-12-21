@@ -1,16 +1,16 @@
 class Okf < Formula
   desc "Offline command-line workbench for Open Knowledge Format bundles"
   homepage "https://github.com/koizumikento/okf-workbench"
-  version "0.4.5"
+  version "0.4.7"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/koizumikento/okf-workbench/releases/download/v0.4.5/okf-cli-macos-aarch64.tar.gz"
-      sha256 "4c9c74029ea8b0c2702740be6b37edb1f2062630e2c99c64c3c94f7253cef80a"
+      url "https://github.com/koizumikento/okf-workbench/releases/download/v0.4.7/okf-cli-macos-aarch64.tar.gz"
+      sha256 "fce3b89778c6b31ba9785d351533f0b00f4a05d4505bcca0f6f14af96112ab6e"
     else
-      url "https://github.com/koizumikento/okf-workbench/releases/download/v0.4.5/okf-cli-macos-x86_64.tar.gz"
-      sha256 "21fbae67868a6c8cc0f55649407d271e95f80a948c367eb1a3a48e23c994d7eb"
+      url "https://github.com/koizumikento/okf-workbench/releases/download/v0.4.7/okf-cli-macos-x86_64.tar.gz"
+      sha256 "cd12fb46a2cd7deeaf4b7859cfeda4d5008f46f85af62ee4db2936229b5e721d"
     end
   end
 
@@ -22,6 +22,6 @@ class Okf < Formula
 
   test do
     output = shell_output("#{bin}/okf version")
-    assert_match "0.4.5", output
+    assert_match "0.4.7", output
   end
 end
